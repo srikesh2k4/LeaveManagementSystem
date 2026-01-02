@@ -1,0 +1,109 @@
+############################
+# Build results
+############################
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+############################
+# Visual Studio
+############################
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+############################
+# Visual Studio Code
+############################
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+############################
+# Rider / JetBrains
+############################
+.idea/
+*.sln.iml
+
+############################
+# OS generated files
+############################
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################
+# NuGet
+############################
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+############################
+# .NET Core / ASP.NET
+############################
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+############################
+# Publish outputs
+############################
+**/publish/
+**/wwwroot/lib/
+
+############################
+# Test results
+############################
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+############################
+# Resharper
+############################
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+############################
+# BenchmarkDotNet
+############################
+BenchmarkDotNet.Artifacts/
+
+############################
+# DotCover
+############################
+*.dcvr
+*.dotCover
+
+############################
+# Azure / Cloud
+############################
+*.Publish.xml
+*.azurePubxml
+*.pubxml
+*.publishproj
+
+############################
+# Others
+############################
+*.tmp
+*.bak
+*.swp
+*.orig
